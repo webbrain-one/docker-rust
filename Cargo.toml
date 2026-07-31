@@ -3,3 +3,4 @@
 name = "docker-rust"
 version = "0.0.2"
 authors = ["Abhinav Ajaonkar <abhinav316@gmail.com>"]
+edition = "2021"
